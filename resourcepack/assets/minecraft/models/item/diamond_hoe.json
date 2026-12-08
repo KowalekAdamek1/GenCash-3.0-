@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:item/diamond_hoe",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1403
+      },
+      "model": "gencash:item/brush_3_diamond"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1415
+      },
+      "model": "gencash:item/brush_5_diamond"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1427
+      },
+      "model": "gencash:item/brush_7_diamond"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1439
+      },
+      "model": "gencash:item/brush_9_diamond"
+    }
+  ]
+}

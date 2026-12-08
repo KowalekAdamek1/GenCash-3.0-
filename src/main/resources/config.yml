@@ -1,0 +1,30 @@
+economy:
+  starting-wallet: 0.0
+  starting-vpln: 0.0
+drops:
+  base-vpln-per-crop: 0.10
+  totem-bonus-percent: 50
+upgrade:
+  # Pierwsze ulepszenie kosztuje 1000$; kolejne rosną stopniowo.
+  base-cost: 1000
+  growth-factor: 1.18
+  # Materiał po osiągnięciu odpowiedniej liczby ulepszeń:
+  material-tiers:
+    0: WOODEN
+    10: STONE
+    25: IRON
+    45: GOLDEN
+    55: DIAMOND
+    65: NETHERITE
+brush:
+  sizes: [3, 5, 7, 9]
+  # CustomModelData przypisane do tekstur; zwykła motyka ma brak CMD.
+  custom-model-data:
+    wood: {3: 1003, 5: 1015, 7: 1027, 9: 1039}
+    stone: {3: 1103, 5: 1115, 7: 1127, 9: 1139}
+    iron: {3: 1203, 5: 1215, 7: 1227, 9: 1239}
+    gold: {3: 1303, 5: 1315, 7: 1327, 9: 1339}
+    diamond: {3: 1403, 5: 1415, 7: 1427, 9: 1439}
+    netherite: {3: 1503, 5: 1515, 7: 1527, 9: 1539}
+totem:
+  custom-model-data: 1901

@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:item/stone_hoe",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1103
+      },
+      "model": "gencash:item/brush_3_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1115
+      },
+      "model": "gencash:item/brush_5_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1127
+      },
+      "model": "gencash:item/brush_7_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1139
+      },
+      "model": "gencash:item/brush_9_stone"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1901
+      },
+      "model": "gencash:item/totem_drop"
+    }
+  ]
+}

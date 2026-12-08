@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:item/iron_hoe",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1203
+      },
+      "model": "gencash:item/brush_3_iron"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1215
+      },
+      "model": "gencash:item/brush_5_iron"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1227
+      },
+      "model": "gencash:item/brush_7_iron"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1239
+      },
+      "model": "gencash:item/brush_9_iron"
+    }
+  ]
+}

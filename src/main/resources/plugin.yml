@@ -1,0 +1,16 @@
+name: GenCash
+version: 1.1.0
+main: pl.gencash.GenCashPlugin
+api-version: '1.21'
+commands:
+  portfel: {description: Otwiera portfel}
+  autosell: {description: Przełącza AutoSell}
+  kupmotyke: {description: Darmowa podstawowa motyka}
+  motyka: {description: Sklep i ulepszanie motyki}
+  drop: {description: Statystyki dropu}
+  farmy: {description: Lista farm}
+  rangi: {description: Lista rang}
+  kit: {description: Odbiera kit}
+  gencash: {description: Administracja GenCash}
+permissions:
+  gencash.admin: {default: op}

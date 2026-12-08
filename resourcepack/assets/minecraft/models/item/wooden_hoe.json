@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:item/wooden_hoe",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1003
+      },
+      "model": "gencash:item/brush_3_wood"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1015
+      },
+      "model": "gencash:item/brush_5_wood"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1027
+      },
+      "model": "gencash:item/brush_7_wood"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1039
+      },
+      "model": "gencash:item/brush_9_wood"
+    }
+  ]
+}
